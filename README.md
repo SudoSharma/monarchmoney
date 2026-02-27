@@ -1,6 +1,22 @@
-# Monarch Money
+# Monarch Money (Patched Fork)
 
-Python library for accessing [Monarch Money](https://www.monarchmoney.com/referral/ngam2i643l) data.
+> **Fork of [hammem/monarchmoney](https://github.com/hammem/monarchmoney)** with a fix for the API domain change from `api.monarchmoney.com` → `api.monarch.com` (February 2026). The upstream library was returning HTTP 525 errors on login. See [upstream PR #180](https://github.com/hammem/monarchmoney/pull/180). Once that PR is merged and released, use the original package instead.
+
+### Install this fork
+
+```bash
+pip install git+https://github.com/sudosharma/monarchmoney.git
+```
+
+Or in `pyproject.toml` / `requirements.txt`:
+
+```
+monarchmoney @ git+https://github.com/sudosharma/monarchmoney.git
+```
+
+---
+
+Python library for accessing [Monarch Money](https://www.monarchmoney.com) data.
 
 # Installation
 
